@@ -1,0 +1,16 @@
+[package]
+name = "yueduqi-web"
+version = "0.1.0"
+edition = "2021"
+description = "阅读器 Web 端（axum，复用单页前端）"
+
+[dependencies]
+yueduqi-core = { path = "../core" }
+axum = { version = "0.8", features = ["multipart"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
