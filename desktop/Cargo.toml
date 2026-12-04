@@ -1,0 +1,10 @@
+[package]
+name = "yueduqi-desktop"
+version = "0.1.0"
+edition = "2021"
+description = "阅读器桌面端（egui）"
+
+[dependencies]
+yueduqi-core = { path = "../core" }
+eframe = "0.31"
+anyhow = "1"
