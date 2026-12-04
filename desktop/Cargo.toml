@@ -8,3 +8,4 @@ description = "阅读器桌面端（egui）"
 yueduqi-core = { path = "../core" }
 eframe = "0.31"
 anyhow = "1"
+rfd = "0.15"

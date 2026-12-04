@@ -9,5 +9,6 @@ pub mod parser;
 pub mod repo;
 
 pub use error::CoreError;
+pub use rusqlite::Connection; // 界面层需要持有连接，从 core 统一出口拿类型
 
 pub type Result<T> = std::result::Result<T, CoreError>;
