@@ -1,0 +1,14 @@
+[package]
+name = "yueduqi-core"
+version = "0.1.0"
+edition = "2021"
+description = "阅读器核心库：数据库、数据访问、TXT/EPUB 解析"
+
+[dependencies]
+rusqlite = { version = "0.32", features = ["bundled"] }
+thiserror = "2"
+regex = "1"
+encoding_rs = "0.8"
+zip = { version = "2", default-features = false }
+quick-xml = "0.38"
+dirs = "6"
